@@ -1,0 +1,426 @@
+/* ========== Google Font ========== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#5B4BFF,#00C9A7);
+    min-height:100vh;
+    color:white;
+}
+
+/* ========== Header ========== */
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+
+}
+
+.logo{
+
+font-size:28px;
+font-weight:700;
+
+}
+
+nav{
+
+display:flex;
+align-items:center;
+gap:20px;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+font-weight:500;
+
+}
+
+nav button{
+
+background:white;
+border:none;
+padding:8px 14px;
+border-radius:8px;
+cursor:pointer;
+font-size:18px;
+
+}
+
+/* ========== Hero ========== */
+
+.hero{
+
+text-align:center;
+padding:50px 20px;
+
+}
+
+.hero h1{
+
+font-size:45px;
+margin-bottom:15px;
+
+}
+
+.hero p{
+
+font-size:18px;
+opacity:.9;
+max-width:700px;
+margin:auto;
+
+}
+
+/* ========== Main Container ========== */
+
+.container{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+padding:40px;
+
+}
+
+/* ========== Cards ========== */
+
+.left-panel,
+.right-panel{
+
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(15px);
+border-radius:20px;
+padding:30px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+}
+
+.left-panel h2,
+.right-panel h2{
+
+margin-bottom:20px;
+
+}
+
+/* ========== Inputs ========== */
+
+.form-group{
+
+display:flex;
+flex-direction:column;
+margin-bottom:18px;
+
+}
+
+.form-group label{
+
+margin-bottom:8px;
+font-weight:600;
+
+}
+
+.form-group input,
+.form-group select{
+
+padding:14px;
+border:none;
+border-radius:10px;
+font-size:15px;
+outline:none;
+
+}
+
+/* ========== Row ========== */
+
+.row{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+
+}
+/* ========== Interest Grid ========== */
+
+.interest-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+gap:12px;
+margin:20px 0;
+
+}
+
+.interest-grid label{
+
+background:rgba(255,255,255,.15);
+padding:12px;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+display:flex;
+align-items:center;
+gap:8px;
+font-size:14px;
+
+}
+
+.interest-grid label:hover{
+
+background:rgba(255,255,255,.3);
+transform:translateY(-3px);
+
+}
+
+.interest-grid input{
+
+transform:scale(1.15);
+
+}
+
+/* ========== Generate Button ========== */
+
+#generate{
+
+width:100%;
+margin-top:25px;
+padding:16px;
+border:none;
+border-radius:12px;
+font-size:18px;
+font-weight:600;
+cursor:pointer;
+background:#FFD54F;
+color:#222;
+transition:.3s;
+
+}
+
+#generate:hover{
+
+background:#FFE082;
+transform:translateY(-2px);
+
+}
+
+/* ========== Loading ========== */
+
+.hidden{
+
+display:none;
+
+}
+
+.loader{
+
+width:60px;
+height:60px;
+margin:20px auto;
+border:6px solid rgba(255,255,255,.25);
+border-top:6px solid white;
+border-radius:50%;
+animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/* ========== Result Box ========== */
+
+#result{
+
+background:white;
+color:#222;
+padding:25px;
+border-radius:15px;
+min-height:420px;
+margin-top:15px;
+overflow:auto;
+line-height:1.8;
+
+}
+
+#result h1,
+#result h2,
+#result h3{
+
+color:#5B4BFF;
+margin-top:18px;
+
+}
+
+#result ul{
+
+margin-left:20px;
+
+}
+
+.placeholder{
+
+text-align:center;
+margin-top:120px;
+color:#777;
+
+}
+
+/* ========== Action Buttons ========== */
+
+.actions{
+
+display:flex;
+gap:10px;
+margin-top:20px;
+
+}
+
+.actions button{
+
+flex:1;
+padding:12px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:600;
+background:white;
+transition:.3s;
+
+}
+
+.actions button:hover{
+
+transform:translateY(-2px);
+background:#f0f0f0;
+
+}
+
+/* ========== Footer ========== */
+
+footer{
+
+text-align:center;
+padding:30px;
+margin-top:40px;
+background:rgba(255,255,255,.08);
+
+}
+
+/* ========== Dark Mode ========== */
+
+.dark{
+
+background:#111827;
+color:white;
+
+}
+
+.dark header{
+
+background:#1f2937;
+
+}
+
+.dark .left-panel,
+.dark .right-panel{
+
+background:#1f2937;
+
+}
+
+.dark input,
+.dark select{
+
+background:#374151;
+color:white;
+
+}
+
+.dark #result{
+
+background:#111827;
+color:white;
+
+}
+
+.dark .actions button{
+
+background:#374151;
+color:white;
+
+}
+
+/* ========== Mobile ========== */
+
+@media(max-width:900px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+.hero h1{
+
+font-size:32px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+header{
+
+flex-direction:column;
+gap:15px;
+
+}
+
+nav{
+
+flex-wrap:wrap;
+justify-content:center;
+
+}
+
+.row{
+
+grid-template-columns:1fr;
+
+}
+
+.interest-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.actions{
+
+flex-direction:column;
+
+}
+
+}

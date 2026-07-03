@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Travel Planner Pro</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+🌍 AI Travel Planner
+
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#">Features</a>
+
+<a href="#">About</a>
+
+<button id="themeBtn">
+
+🌙
+
+</button>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>
+
+Plan Your Dream Vacation With AI
+
+</h1>
+
+<p>
+
+Create personalized itineraries, hotels, food guides and travel tips within seconds.
+
+</p>
+
+</section>
+
+<div class="container">
+
+<!-- LEFT SIDE -->
+
+<div class="left-panel">
+
+<h2>
+
+Trip Details
+
+</h2>
+
+<div class="form-group">
+
+<label>
+
+Starting Location
+
+</label>
+
+<input
+id="from"
+type="text"
+placeholder="Lucknow">
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Destination
+
+</label>
+
+<input
+id="destination"
+type="text"
+placeholder="Goa">
+
+</div>
+
+<div class="row">
+
+<div class="form-group">
+
+<label>
+
+Start Date
+
+</label>
+
+<input
+id="startDate"
+type="date">
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+End Date
+
+</label>
+
+<input
+id="endDate"
+type="date">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="form-group">
+
+<label>
+
+Travellers
+
+</label>
+
+<input
+id="travellers"
+type="number"
+value="2"
+min="1">
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Budget
+
+</label>
+
+<input
+id="budget"
+type="number"
+placeholder="50000">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="form-group">
+
+<label>
+
+Currency
+
+</label>
+
+<select id="currency">
+
+<option value="INR">₹ INR</option>
+
+<option value="USD">$ USD</option>
+
+<option value="EUR">€ EUR</option>
+
+<option value="GBP">£ GBP</option>
+
+<option value="AED">AED</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Travel Style
+
+</label>
+
+<select id="style">
+
+<option>Budget</option>
+
+<option>Luxury</option>
+
+<option>Adventure</option>
+
+<option>Solo</option>
+
+<option>Couple</option>
+
+<option>Family</option>
+
+<option>Business</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="form-group">
+
+<label>
+
+Hotel Preference
+
+</label>
+
+<select id="hotel">
+
+<option>Budget Hotel</option>
+
+<option>3 Star</option>
+
+<option>4 Star</option>
+
+<option>5 Star</option>
+
+<option>Resort</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Food Preference
+
+</label>
+
+<select id="food">
+
+<option>Vegetarian</option>
+
+<option>Non Vegetarian</option>
+
+<option>Vegan</option>
+
+<option>No Preference</option>
+
+</select>
+
+</div>
+
+</div>
+<h3>Select Your Interests</h3>
+
+<div class="interest-grid">
+
+<label><input type="checkbox" value="Beaches">🏖️ Beaches</label>
+
+<label><input type="checkbox" value="Mountains">⛰️ Mountains</label>
+
+<label><input type="checkbox" value="Nature">🌿 Nature</label>
+
+<label><input type="checkbox" value="Wildlife">🦁 Wildlife</label>
+
+<label><input type="checkbox" value="Camping">🏕️ Camping</label>
+
+<label><input type="checkbox" value="Trekking">🥾 Trekking</label>
+
+<label><input type="checkbox" value="Road Trip">🚗 Road Trip</label>
+
+<label><input type="checkbox" value="Photography">📷 Photography</label>
+
+<label><input type="checkbox" value="Food">🍜 Food</label>
+
+<label><input type="checkbox" value="Street Food">🌮 Street Food</label>
+
+<label><input type="checkbox" value="Shopping">🛍️ Shopping</label>
+
+<label><input type="checkbox" value="Nightlife">🌃 Nightlife</label>
+
+<label><input type="checkbox" value="Museums">🏛️ Museums</label>
+
+<label><input type="checkbox" value="History">🏰 Historical Places</label>
+
+<label><input type="checkbox" value="Temples">🛕 Temples</label>
+
+<label><input type="checkbox" value="Waterfalls">💦 Waterfalls</label>
+
+<label><input type="checkbox" value="Snow">❄️ Snow</label>
+
+<label><input type="checkbox" value="Adventure Sports">🪂 Adventure Sports</label>
+
+<label><input type="checkbox" value="Boating">🚤 Boating</label>
+
+<label><input type="checkbox" value="Cruise">🛳️ Cruise</label>
+
+<label><input type="checkbox" value="Safari">🐘 Safari</label>
+
+<label><input type="checkbox" value="Relaxation">🧘 Relaxation</label>
+
+<label><input type="checkbox" value="Culture">🎭 Culture</label>
+
+<label><input type="checkbox" value="Festivals">🎉 Festivals</label>
+
+</div>
+
+<div class="row">
+
+<div class="form-group">
+
+<label>
+
+Preferred Weather
+
+</label>
+
+<select id="weather">
+
+<option>Any</option>
+
+<option>Cold</option>
+
+<option>Pleasant</option>
+
+<option>Hot</option>
+
+<option>Snowy</option>
+
+<option>Rainy</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>
+
+Transportation
+
+</label>
+
+<select id="transport">
+
+<option>Flight</option>
+
+<option>Train</option>
+
+<option>Bus</option>
+
+<option>Car</option>
+
+<option>No Preference</option>
+
+</select>
+
+</div>
+
+</div>
+
+<button id="generate">
+
+🚀 Generate AI Travel Plan
+
+</button>
+
+</div>
+
+<!-- ================= RIGHT PANEL ================= -->
+
+<div class="right-panel">
+
+<div id="loading" class="hidden">
+
+<div class="loader"></div>
+
+<p>
+
+AI is creating your perfect vacation...
+
+</p>
+
+</div>
+
+<div id="result">
+
+<h2>
+
+🌍 Your Travel Plan
+
+</h2>
+
+<p class="placeholder">
+
+Fill the form and click
+<strong>Generate AI Travel Plan</strong>
+
+</p>
+
+</div>
+
+<div class="actions">
+
+<button id="copyBtn">
+
+📋 Copy
+
+</button>
+
+<button id="pdfBtn">
+
+📄 PDF
+
+</button>
+
+<button id="printBtn">
+
+🖨️ Print
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+Made with ❤️ using HTML, CSS, JavaScript & Groq AI
+
+</p>
+
+</footer>
+
+<script src="config.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
